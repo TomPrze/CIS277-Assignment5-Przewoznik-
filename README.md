@@ -14,12 +14,12 @@ My initial implementation plan is:
 Neighbors
 ```
 Vertex            Neighbors
-A	                B, C
-B	                A, D
-C	                A, E
-D	                B, E
-E	                C, D, F
-F	                E
+A	            B, C
+B	            A, D
+C	            A, E
+D	            B, E
+E	            C, D, F
+F	            E
 ```
 
 BFS Queue
