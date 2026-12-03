@@ -44,9 +44,9 @@ A → B → D → E → C → F
 ```
 
 DFS Recursion
-```
+
 The first call to finish will be DFS(C), because both of its neighbors, A and E, will have already been visited by the time it is called. DFS(E) will then resume and continue to its neighbors.
-```
+
 
 Campus Graph
 ```
