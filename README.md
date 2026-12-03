@@ -1,1 +1,9 @@
-# CIS277-Assignment5-Przewoznik-
+# Design
+Predictions:
+Vertex processed	  Queue afterward
+A	                  B, C
+B	                  C, D
+C	                  D, E
+D                   E
+E	                  F
+F	                  Empty
