@@ -9,8 +9,21 @@ My initial implementation plan is:
 - **Visited and Parent Records:** A vertex will be marked as visited and have its parent recorded when it is first discovered, before it is added to the queue. This prevents duplicate queue entries and allows the shortest route to be reconstructed.
 - **Recursive DFS:** DFS will use a recursive helper function to explore unvisited neighbors. When a vertex has no unvisited neighbors, its function call will return to the parent call so the search can continue.
 
-Predictions:
-```sh
+## Predictions:
+
+Neighbors
+```
+Vertex            Neighbors
+A	                B, C
+B	                A, D
+C	                A, E
+D	                B, E
+E	                C, D, F
+F	                E
+```
+
+BFS Queue
+```
 Vertex processed	Queue afterward
 A	                B, C
 B	                C, D
@@ -19,3 +32,39 @@ D	                E
 E	                F
 F	                Empty
 ```
+
+BFS Shortest Path
+```
+A -> C -> E -> F
+```
+
+DFS Order
+```
+A → B → D → E → C → F
+```
+
+DFS Recursion
+```
+The first call to finish will be DFS(C), because both of its neighbors, A and E, will have already been visited by the time it is called. DFS(E) will then resume and continue to its neighbors.
+```
+
+Campus Graph
+```
+      A
+     / \
+    B   C
+    |   |
+    D - E
+        |
+        F  
+```
+
+## How to Compile
+
+## How to Run
+
+## Tests and Results
+
+## Analysis Questions
+
+## AI Use
