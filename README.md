@@ -85,9 +85,7 @@ To run the tests:
 ```
 
 ## Tests and Results
-
-
-All nine tests passed.
+All nine student tests passed.
 
 | # | Test Input / Scenario | Expected Result | Actual Result | Status |
 |---|---|---|---|---|
@@ -103,14 +101,13 @@ All nine tests passed.
 
 **Student Test Summary:** 9 passed, 0 failed.
 
-### Assignment 5 Validator
-
-- Expected result: All required checks pass.
-- Actual result: [Record the validator output after running it.]
-- Status: [Record PASS or FAIL.]
-
-
 ## Analysis Questions
-
+### 1. 
+BFS uses a FIFO queue, so when it process A, it discovers and then adds both B and C. From B, it then discovers D, placing it after the already discovered C. When C is processed, it discovers E and is set as its parent.
+### 2.
+The DFS call for C has no unvisited neighbors to explore, so it returns. It will then resume on E, checking its neighbors and discovering F.
+### 3.
+The time complexities for both BFS and DFS are both O(V + E). The auxiliary space bounds for both are O(V).
 
 ## AI Use
+ChatGPT was used to help create the test code, how to better format the README.md, and for error fixing. It also taught me how to create a helper function for the DFS function. 
