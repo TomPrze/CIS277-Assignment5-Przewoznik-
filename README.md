@@ -62,11 +62,30 @@ Campus Graph
 ```
 
 ## How to Compile
+To compile main:
+```sh
+g++ -std=c++23 -Wall -Wextra -pedantic main.cpp GraphSearch.cpp -o campus_search
+```
+To compile the tests:
+```sh
+g++ -std=c++23 -Wall -Wextra -pedantic -I. tests/student_tests.cpp GraphSearch.cpp -o student_tests
+```
 
 ## How to Run
+To run main:
+```sh
+./campus_search
+```
+To run the tests:
+```sh
+./student_tests
+```
+
 
 ## Tests and Results
 
+
 ## Analysis Questions
+
 
 ## AI Use
