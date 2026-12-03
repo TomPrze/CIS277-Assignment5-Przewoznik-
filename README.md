@@ -1,3 +1,6 @@
+## Student
+Tomasz Przewoznik
+
 ## Design
 
 This program explores a campus map with breadth-first search (BFS) and depth-first search (DFS). It builds an adjacency list from walkway pairs. BFS returns the route with the fewest walkways, while recursive DFS returns the order in which buildings are first visited. Each walkway is two-way and counts as one step.
@@ -81,8 +84,30 @@ To run the tests:
 ./student_tests
 ```
 
-
 ## Tests and Results
+
+
+All nine tests passed.
+
+| # | Test Input / Scenario | Expected Result | Actual Result | Status |
+|---|---|---|---|---|
+| 1 | Graph with duplicate, reversed, and unsorted edges, plus an isolated vertex | Correct undirected adjacency lists, sorted neighbors, no duplicates, and isolated vertex preserved | Matched expected graph | PASS |
+| 2 | Graph with 0 vertices and no edges | Empty graph | Empty graph | PASS |
+| 3 | BFS from vertex 0 to vertex 3 | `{0, 1, 3}` | `{0, 1, 3}` | PASS |
+| 4 | BFS from vertex 0 to itself | `{0}` | `{0}` | PASS |
+| 5 | BFS from vertex 0 to isolated vertex 4 | Empty vector | Empty vector | PASS |
+| 6 | DFS starting at vertex 0 | `{0, 1, 3, 2}` | `{0, 1, 3, 2}` | PASS |
+| 7 | DFS starting at vertex 0, checking isolated vertex 4 is excluded | Four reachable vertices | Four reachable vertices | PASS |
+| 8 | DFS starting at isolated vertex 4 | `{4}` | `{4}` | PASS |
+| 9 | BFS on a modified graph, from vertex 0 to vertex 3 | `{0, 1, 3}` | `{0, 1, 3}` | PASS |
+
+**Student Test Summary:** 9 passed, 0 failed.
+
+### Assignment 5 Validator
+
+- Expected result: All required checks pass.
+- Actual result: [Record the validator output after running it.]
+- Status: [Record PASS or FAIL.]
 
 
 ## Analysis Questions
